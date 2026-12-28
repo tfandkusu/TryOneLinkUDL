@@ -3,7 +3,8 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-export ANDROID_SDK_ROOT="${ANDROID_SDK_ROOT:-/opt/android-sdk}"
+ENV_FILE="${TOLUDL_ANDROID_ENV:-$HOME/.toludl-android-env.sh}"
+export ANDROID_SDK_ROOT="${ANDROID_SDK_ROOT:-$HOME/android-sdk}"
 export ANDROID_HOME="$ANDROID_SDK_ROOT"
 CMDLINE_TOOLS_ZIP="commandlinetools-linux-11076708_latest.zip"
 CMDLINE_TOOLS_URL="https://dl.google.com/android/repository/${CMDLINE_TOOLS_ZIP}"
@@ -58,11 +59,11 @@ cd "$ROOT/android"
 chmod +x gradlew
 ./gradlew assembleDebug test
 
-grep -q ANDROID_SDK_ROOT /etc/profile.d/toludl-android.sh 2>/dev/null || \
-  sudo tee /etc/profile.d/toludl-android.sh >/dev/null <<EOF
+cat >"$ENV_FILE" <<EOF
 export ANDROID_SDK_ROOT=${ANDROID_SDK_ROOT}
 export ANDROID_HOME=\$ANDROID_SDK_ROOT
 export PATH="\$ANDROID_SDK_ROOT/platform-tools:\$ANDROID_SDK_ROOT/emulator:\$ANDROID_SDK_ROOT/cmdline-tools/latest/bin:\$PATH"
 EOF
+chmod 644 "$ENV_FILE"
 
 echo "Android cloud install OK (sdk=${ANDROID_SDK_ROOT}, avd=toludl_verify)"

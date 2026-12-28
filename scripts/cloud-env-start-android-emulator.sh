@@ -2,8 +2,10 @@
 # エージェント起動時: KVM 上でエミュレータをバックグラウンド起動（start 用）。
 set -euo pipefail
 
-source /etc/profile.d/toludl-android.sh 2>/dev/null || true
-export ANDROID_SDK_ROOT="${ANDROID_SDK_ROOT:-/opt/android-sdk}"
+ENV_FILE="${TOLUDL_ANDROID_ENV:-$HOME/.toludl-android-env.sh}"
+# shellcheck source=/dev/null
+source "$ENV_FILE" 2>/dev/null || true
+export ANDROID_SDK_ROOT="${ANDROID_SDK_ROOT:-$HOME/android-sdk}"
 export ANDROID_HOME="$ANDROID_SDK_ROOT"
 export PATH="$ANDROID_SDK_ROOT/platform-tools:$ANDROID_SDK_ROOT/emulator:$PATH"
 
