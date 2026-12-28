@@ -15,7 +15,8 @@ struct ContentView: View {
             .navigationTitle("キャンペーンコード")
         }
         .task {
-            await store.finalizeIfNoDeepLink()
+            let timeout: UInt64 = AppsFlyerConfig.isConfigured ? 2_000_000_000 : 800_000_000
+            await store.finalizeIfNoDeepLink(timeoutNanoseconds: timeout)
         }
     }
 

@@ -4,7 +4,10 @@
 
 - iOS / Android サンプルアプリ（`com.tfandkusu.toludl`、UDL `deep_link_value` = `toludl://open?campaign_code=…`）
 - ビルド検証: ローカル + GitHub Actions（[PR #1](https://github.com/tfandkusu/TryOneLinkUDL/pull/1) CI グリーン）
-- iOS 暫定録画: `/opt/cursor/artifacts/ios-custom-scheme-direct-and-launcher.mp4`（`toludl://` Direct + ランチャー未取得）
+- iOS 暫定録画（`./scripts/record-ios-scenario2-3.sh`）:
+  - `/opt/cursor/artifacts/ios-scenario2-custom-scheme-XYZ789.mp4`（シナリオ 2・カスタムスキーム）
+  - `/opt/cursor/artifacts/ios-scenario3-launcher-no-code.mp4`（シナリオ 3）
+- iOS 修正: SwiftUI `.onOpenURL` で `toludl://` を受信（PR #2 ブランチ）
 
 ## ブロック中
 

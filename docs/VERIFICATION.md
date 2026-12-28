@@ -26,6 +26,18 @@
 1. リンクを開かずアイコンから起動
 2. **期待:** 取得できませんでした
 
+## iOS 暫定録画（Dev Key 不要）
+
+カスタムスキームでシナリオ 2・3 の画面確認:
+
+```bash
+./scripts/record-ios-scenario2-3.sh
+# 出力: /opt/cursor/artifacts/ios-scenario2-custom-scheme-XYZ789.mp4
+#       /opt/cursor/artifacts/ios-scenario3-launcher-no-code.mp4
+```
+
+OneLink 経由は `./scripts/apply-cloud-secrets.sh` 後に再録画する。
+
 ## 動画 Issue
 
 - **iOS 用 Issue** と **Android 用 Issue** を別に作成（テンプレート参照）
