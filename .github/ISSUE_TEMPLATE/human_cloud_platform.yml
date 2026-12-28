@@ -1,0 +1,26 @@
+name: Human — 検証用 Cloud Agent OS（macOS / Ubuntu）
+description: UDL 動画撮影などでエージェントが macOS と Ubuntu のどちらで動かすか人間に確認するときのテンプレート
+title: "Human: 検証用 Cloud Agent を macOS / Ubuntu のどちらで動かすか"
+labels:
+  - Human
+body:
+  - type: markdown
+    attributes:
+      value: |
+        [goal.md](../blob/main/goal.md) のとおり、エージェントは **macOS / Ubuntu のどちらで動かすか迷ったら人間に確認してよい** と定義されています。
+        目安: **iOS**（Xcode / シミュレータ）は **macOS**、**Android エミュレータ**（KVM）は **Ubuntu**。
+  - type: dropdown
+    id: platform
+    attributes:
+      label: このリポジトリの次の検証・録画はどの OS で実行する？
+      options:
+        - macOS（iOS 中心、Android はビルドのみ）
+        - Ubuntu（Android エミュレータ録画）
+        - macOS と Ubuntu の両方（Issue で作業を分ける）
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: 補足（実機、別 Environment 名など）
+      placeholder: 例）Android は実機で録画するので macOS のみでよい
