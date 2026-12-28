@@ -57,21 +57,20 @@
 
 - ストアにアプリは公開しない
 - そのため、ストアが関わる動作確認は公式のテスト用の機能で代替してよい
-- すべての作業はクラウドエージェントで行う
+- **UDL の動作確認（ビルド・シミュレータ/実機・録画）は開発者のローカル環境で行う**（従来案のリモート Cloud Agent 実行は使わない）
+- 認証情報は **ローカルの環境変数**または **gitignore 済みの設定ファイル**に置く（[docs/LOCAL_ENV.md](./docs/LOCAL_ENV.md)）
 - 途中経過は Issue でもリポジトリ内でも好きに保存してよい
 
 # 人間への指示
 
-- 初期状態ではクラウドエージェントの設定も、AppsFlyer への登録も行っていない。
+- 初期状態では AppsFlyer への登録も、ローカル検証用の環境変数設定も行っていない。
 - あなたができないことは、人間に依頼することができる
 - 人間への依頼方法は Issue を追加することによって行う
 - Issue の作成・更新はシェルで **`gh` コマンド**を使う（例: `gh issue create`、`gh issue comment`）。Cloud Agent 付属の GitHub MCP（cursor-github）は Issue の参照・検索のみで、作成 API はない。
 - Issue には `Human` ラベルをつける
-- **Cloud Agent の実行 OS（macOS / Ubuntu）**をどちらにするか迷うときは、人間に選んでもらってよい（チャットでの質問でも、Human Issue での確認でもよい）。例: iOS のビルド・シミュレータ録画は macOS、Android エミュレータの KVM 録画は Ubuntu が向きやすい。
-
 ## 推奨
 
-必須ではないが、人間が行うとエージェントの再開が楽になることも、あなたが人間に指示出してよい。
+必須ではないが、人間が行うと検証が進みやすいことも、あなたが人間に指示出してよい。
 
-- **クラウドエージェント環境**: リポジトリ用 Environment の整備、エージェント提案の環境設定の反映、環境ビルドの成功、Dev Key などのシークレット登録、**検証用に macOS / Ubuntu のどちらの環境を使うかの方針**。
-- **AppsFlyer**: ダッシュボード登録・OneLink のテスト準備。
+- **ローカル環境**: [docs/LOCAL_ENV.md](./docs/LOCAL_ENV.md) の環境変数（または `Secrets.xcconfig` / `local.properties`）の設定、Xcode・Android SDK・実機 adb の準備。
+- **AppsFlyer**: ダッシュボード登録・OneLink のテスト準備・テスト URL の Issue コメント共有（リポジトリには載せない）。
