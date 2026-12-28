@@ -1,0 +1,366 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		79D77B287A55550A4F80708D /* AppsFlyerConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C88610FED010C2AA6B7675B /* AppsFlyerConfig.swift */; };
+		7D43C27704507E3988ACF908 /* CampaignCodeStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE7540EE570395294036AC09 /* CampaignCodeStore.swift */; };
+		9770B0B0BA03D3C660A1E027 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63BF8B9BC85D978361E624E9 /* ContentView.swift */; };
+		A3F7FD3F2C8B429749520353 /* TryOneLinkUDLApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52736D09684AE9EFA059AFC7 /* TryOneLinkUDLApp.swift */; };
+		CCA424E44C324D55126D1504 /* AppsFlyerLib in Frameworks */ = {isa = PBXBuildFile; productRef = 2E9CC7B08BE50972BECE43F5 /* AppsFlyerLib */; };
+		D29C7E645AFE3BF8BAEC2FF2 /* CampaignCode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BD02BAEE9F22C3A9BE3AA6A /* CampaignCode.swift */; };
+		FCBC3C5A26C4C47305F9235B /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = E80EE59AE544E29B119005B9 /* AppDelegate.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		52736D09684AE9EFA059AFC7 /* TryOneLinkUDLApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TryOneLinkUDLApp.swift; sourceTree = "<group>"; };
+		63BF8B9BC85D978361E624E9 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		774B3AFF7B783633220D25FA /* TryOneLinkUDL.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TryOneLinkUDL.entitlements; sourceTree = "<group>"; };
+		7BD02BAEE9F22C3A9BE3AA6A /* CampaignCode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CampaignCode.swift; sourceTree = "<group>"; };
+		7C88610FED010C2AA6B7675B /* AppsFlyerConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppsFlyerConfig.swift; sourceTree = "<group>"; };
+		C9ECBAE8A03975790091E026 /* TryOneLinkUDL.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TryOneLinkUDL.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E80EE59AE544E29B119005B9 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		EE7540EE570395294036AC09 /* CampaignCodeStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CampaignCodeStore.swift; sourceTree = "<group>"; };
+		F3FD31344D6DB31CD77DF712 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		FBF4E0DD508DAAF54A40D497 /* AppsFlyer.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = AppsFlyer.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		709A07A1F59987F3DB4A8119 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CCA424E44C324D55126D1504 /* AppsFlyerLib in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		03A21894ABB85ECB2DF7718B /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				FBF4E0DD508DAAF54A40D497 /* AppsFlyer.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		4562348C7D7891028858CC46 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C9ECBAE8A03975790091E026 /* TryOneLinkUDL.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		67E1939772DE82CEF03869A9 = {
+			isa = PBXGroup;
+			children = (
+				03A21894ABB85ECB2DF7718B /* Config */,
+				BE6A470169027C89DE05E726 /* TryOneLinkUDL */,
+				4562348C7D7891028858CC46 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BE6A470169027C89DE05E726 /* TryOneLinkUDL */ = {
+			isa = PBXGroup;
+			children = (
+				E80EE59AE544E29B119005B9 /* AppDelegate.swift */,
+				7C88610FED010C2AA6B7675B /* AppsFlyerConfig.swift */,
+				7BD02BAEE9F22C3A9BE3AA6A /* CampaignCode.swift */,
+				EE7540EE570395294036AC09 /* CampaignCodeStore.swift */,
+				63BF8B9BC85D978361E624E9 /* ContentView.swift */,
+				F3FD31344D6DB31CD77DF712 /* Info.plist */,
+				774B3AFF7B783633220D25FA /* TryOneLinkUDL.entitlements */,
+				52736D09684AE9EFA059AFC7 /* TryOneLinkUDLApp.swift */,
+			);
+			path = TryOneLinkUDL;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1B187BEA16A938457AF876D1 /* TryOneLinkUDL */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7D149B0852BBEF008D47B904 /* Build configuration list for PBXNativeTarget "TryOneLinkUDL" */;
+			buildPhases = (
+				40489AC23A913AEA93CD94CF /* Sources */,
+				709A07A1F59987F3DB4A8119 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TryOneLinkUDL;
+			packageProductDependencies = (
+				2E9CC7B08BE50972BECE43F5 /* AppsFlyerLib */,
+			);
+			productName = TryOneLinkUDL;
+			productReference = C9ECBAE8A03975790091E026 /* TryOneLinkUDL.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		98CF080BE1722F132B0DFA05 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					1B187BEA16A938457AF876D1 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 52BF8FDDCFCC3F8623AC4939 /* Build configuration list for PBXProject "TryOneLinkUDL" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 67E1939772DE82CEF03869A9;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A980CE405D97184550F24911 /* XCRemoteSwiftPackageReference "AppsFlyerFramework" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 4562348C7D7891028858CC46 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1B187BEA16A938457AF876D1 /* TryOneLinkUDL */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		40489AC23A913AEA93CD94CF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FCBC3C5A26C4C47305F9235B /* AppDelegate.swift in Sources */,
+				79D77B287A55550A4F80708D /* AppsFlyerConfig.swift in Sources */,
+				D29C7E645AFE3BF8BAEC2FF2 /* CampaignCode.swift in Sources */,
+				7D43C27704507E3988ACF908 /* CampaignCodeStore.swift in Sources */,
+				9770B0B0BA03D3C660A1E027 /* ContentView.swift in Sources */,
+				A3F7FD3F2C8B429749520353 /* TryOneLinkUDLApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		5E48B10D8342E5C670F6AB61 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = FBF4E0DD508DAAF54A40D497 /* AppsFlyer.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "TryOneLink UDL";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		707324996F23F2FF653D868F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = FBF4E0DD508DAAF54A40D497 /* AppsFlyer.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "TryOneLink UDL";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		91658A9D53BBEE631B83FF22 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = TryOneLinkUDL/TryOneLinkUDL.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = TryOneLinkUDL/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tfandkusu.tryonelinkudl;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CAECB2A1D7B9DEED2C2550C3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = TryOneLinkUDL/TryOneLinkUDL.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = TryOneLinkUDL/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tfandkusu.tryonelinkudl;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		52BF8FDDCFCC3F8623AC4939 /* Build configuration list for PBXProject "TryOneLinkUDL" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				707324996F23F2FF653D868F /* Debug */,
+				5E48B10D8342E5C670F6AB61 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7D149B0852BBEF008D47B904 /* Build configuration list for PBXNativeTarget "TryOneLinkUDL" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				91658A9D53BBEE631B83FF22 /* Debug */,
+				CAECB2A1D7B9DEED2C2550C3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A980CE405D97184550F24911 /* XCRemoteSwiftPackageReference "AppsFlyerFramework" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AppsFlyerSDK/AppsFlyerFramework";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.15.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		2E9CC7B08BE50972BECE43F5 /* AppsFlyerLib */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A980CE405D97184550F24911 /* XCRemoteSwiftPackageReference "AppsFlyerFramework" */;
+			productName = AppsFlyerLib;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 98CF080BE1722F132B0DFA05 /* Project object */;
+}
