@@ -4,10 +4,15 @@
 
 ## 前提
 
-1. **Cloud Agent 環境**に `GH_TOKEN` を登録する（repo スコープで `issues: write` が必要）。
-2. セッション内で `gh` がそのトークンを使うよう、起動時にエクスポートされるか、`gh auth login --with-token` で読み込まれること。
+1. **Cloud Agent のシークレット**に `GH_TOKEN` を登録（repo スコープで `issues: write`）。
+2. シークレットを追加・変更したら **新しい Cloud Agent 実行**を起動する（既存 VM には渡らない）。
+3. 起動直後に確認:
 
-確認:
+```bash
+./scripts/verify-agent-env.sh
+```
+
+手動確認:
 
 ```bash
 test -n "${GH_TOKEN:-}" && echo "GH_TOKEN is set" || echo "GH_TOKEN is missing"

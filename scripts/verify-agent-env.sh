@@ -1,0 +1,38 @@
+#!/usr/bin/env bash
+# 新 Cloud Agent セッション開始時に実行し、ブロッカーを洗い出す。
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+ok=0
+warn=0
+
+check() {
+  if "$@"; then
+    echo "OK  $*"
+    ok=$((ok + 1))
+  else
+    echo "NG  $*"
+    warn=$((warn + 1))
+  fi
+}
+
+echo "=== TryOneLinkUDL agent environment ==="
+
+check test -n "${GH_TOKEN:-}"
+check test -n "${APPSFLYER_DEV_KEY:-}"
+check command -v gh >/dev/null
+check command -v xcodebuild >/dev/null
+check test -x "$ROOT/scripts/gh-create-human-issue.sh"
+check test -f "$ROOT/docs/GITHUB_CLI.md"
+
+if [[ -n "${GH_TOKEN:-}" ]]; then
+  gh auth status >/dev/null 2>&1 && echo "OK  gh auth status" || { echo "NG  gh auth status"; warn=$((warn + 1)); }
+fi
+
+echo "---"
+if [[ $warn -eq 0 ]]; then
+  echo "Ready: run ./scripts/gh-create-human-issue.sh then ./scripts/apply-cloud-secrets.sh"
+  exit 0
+fi
+echo "$warn check(s) failed. See docs/GITHUB_CLI.md and docs/CLOUD_AGENT_SECRETS.md"
+exit 1
