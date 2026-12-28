@@ -18,6 +18,12 @@
 ## マージ済み
 
 - [PR #4](https://github.com/tfandkusu/TryOneLinkUDL/pull/4) Android 検証スクリプト・検証 Issue 用 `gh` コマンド
+- [PR #5](https://github.com/tfandkusu/TryOneLinkUDL/pull/5) Ubuntu nested KVM 環境セットアップ（ドラフトビルド `bld-92790e13` 成功）
+- [PR #6](https://github.com/tfandkusu/TryOneLinkUDL/pull/6) 環境 install の作業ディレクトリ修正
+
+## 進行中
+
+- Android 録画ワーカー `bc-0ad9ce7d`（KVM ビルド `bld-92790e13` 上）
 
 ## 次のステップ（Human 完了後）
 
