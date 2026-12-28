@@ -1,0 +1,40 @@
+name: Build
+
+on:
+  push:
+    branches: [main, "cursor/**"]
+  pull_request:
+
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: android
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: android-actions/setup-android@v3
+      - name: Assemble and test
+        run: |
+          cp local.properties.example local.properties
+          echo "sdk.dir=$ANDROID_SDK_ROOT" >> local.properties
+          ./gradlew assembleDebug test
+
+  ios:
+    runs-on: macos-14
+    defaults:
+      run:
+        working-directory: ios
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build (Simulator)
+        run: |
+          brew install xcodegen
+          xcodegen generate
+          xcodebuild -scheme TryOneLinkUDL \
+            -destination 'platform=iOS Simulator,name=iPhone 16' \
+            -configuration Debug build

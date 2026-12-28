@@ -22,7 +22,7 @@ AppsFlyer **Unified Deep Linking (UDL)** の動作確認用サンプルアプリ
 
 人間が AppsFlyer / OneLink をまだ設定していない場合は、まず [Human 向け Issue](https://github.com/tfandkusu/TryOneLinkUDL/issues) を確認してください。
 
-設定後は [docs/SETUP.md](./docs/SETUP.md) に従ってビルドします。
+設定後は [docs/SETUP.md](./docs/SETUP.md) に従ってビルドします。Cloud Agent で Dev Key を渡す場合は [docs/CLOUD_AGENT_SECRETS.md](./docs/CLOUD_AGENT_SECRETS.md) を参照してください。検証手順は [docs/VERIFICATION.md](./docs/VERIFICATION.md) です。
 
 ## ライセンス
 
