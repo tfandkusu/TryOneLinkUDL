@@ -21,6 +21,14 @@ gh auth status
 
 `Resource not accessible by integration` が出る場合は、Cursor 連携トークンではなく **あなたが発行した PAT / fine-grained token を `GH_TOKEN` として渡す**必要があります。
 
+## Human Issue（Cloud Agent 環境・シークレット）
+
+```bash
+./scripts/gh-create-human-cloud-env.sh
+```
+
+本文: [HUMAN_ISSUE_CLOUD_ENV.md](./HUMAN_ISSUE_CLOUD_ENV.md)
+
 ## Human Issue（AppsFlyer 初期設定）
 
 ```bash
