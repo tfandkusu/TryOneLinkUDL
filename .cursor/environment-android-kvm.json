@@ -1,6 +1,6 @@
 {
   "platform": "ubuntu",
   "virtualization": "nested",
-  "install": "bash scripts/cloud-env-install-android.sh",
-  "start": "bash scripts/cloud-env-start-android-emulator.sh"
+  "install": "cd /agent/repos/TryOneLinkUDL && bash scripts/cloud-env-install-android.sh",
+  "start": "cd /agent/repos/TryOneLinkUDL && bash scripts/cloud-env-start-android-emulator.sh"
 }
