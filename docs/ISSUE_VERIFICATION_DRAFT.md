@@ -5,15 +5,17 @@
 | シナリオ | プラットフォーム | ファイル |
 | --- | --- | --- |
 | 1. Deferred（未インストール→リンク→初回起動） | iOS / Android | （未実施 — AppsFlyer 設定待ち） |
-| 2. Direct（インストール済み→リンク） | iOS / Android | （未実施） |
-| 3. ランチャー起動（未取得） | iOS | `ios-launcher-no-campaign-code.mp4` |
+| 2. Direct（インストール済み→リンク） | iOS | `/opt/cursor/artifacts/ios-scenario2-custom-scheme-XYZ789.mp4`（カスタムスキーム・OneLink 前） |
+| 2. Direct | Android | （Ubuntu/KVM または実機待ち） |
+| 3. ランチャー起動（未取得） | iOS | `/opt/cursor/artifacts/ios-scenario3-launcher-no-code.mp4` |
 | 3. ランチャー起動（未取得） | Android | （エミュレータ要 Linux/KVM または実機） |
 
 ## チェックリスト
 
 - [ ] シナリオ 1
-- [ ] シナリオ 2
-- [x] シナリオ 3（iOS のみ・Dev Key 未設定時の挙動）
+- [ ] シナリオ 2（OneLink / UDL 本番）
+- [x] シナリオ 2（iOS カスタムスキーム `toludl://` のみ）
+- [x] シナリオ 3（iOS）
 
 ## テストリンク
 

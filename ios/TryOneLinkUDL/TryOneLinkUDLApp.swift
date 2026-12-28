@@ -11,6 +11,10 @@ struct TryOneLinkUDLApp: App {
                 .onAppear {
                     appDelegate.campaignCodeStore = campaignCodeStore
                 }
+                .onOpenURL { url in
+                    let code = CampaignCode.parse(fromDeepLinkValue: url.absoluteString)
+                    campaignCodeStore.applyDeepLinkCampaignCode(code)
+                }
         }
     }
 }
