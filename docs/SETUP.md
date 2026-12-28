@@ -9,7 +9,7 @@
 ```bash
 cd ios
 cp Config/Secrets.xcconfig.example Config/Secrets.xcconfig
-# APPSFLYER_DEV_KEY / APPLE_APP_ID を記入
+# APPSFLYER_DEV_KEY（iOS用） / APPLE_APP_ID を記入（Android は local.properties の appsflyer.dev.key）
 xcodegen generate
 xcodebuild -scheme TryOneLinkUDL -destination 'generic/platform=iOS Simulator' build
 ```

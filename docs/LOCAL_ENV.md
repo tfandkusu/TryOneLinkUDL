@@ -6,10 +6,13 @@
 
 | 変数 | 用途 |
 | --- | --- |
-| `APPSFLYER_DEV_KEY` | AppsFlyer Dev Key。`./scripts/apply-cloud-secrets.sh` が `ios/Config/Secrets.xcconfig` と `android/local.properties` を生成する |
+| `APPSFLYER_DEV_KEY_IOS` | iOS アプリ用 Dev Key → `ios/Config/Secrets.xcconfig` の `APPSFLYER_DEV_KEY` |
+| `APPSFLYER_DEV_KEY_ANDROID` | Android アプリ用 Dev Key → `android/local.properties` の `appsflyer.dev.key` |
 | `APPLE_APP_ID` | iOS 用 Apple App ID（`id1234567890` 形式可）。`AppsFlyerConfig.isConfigured` が Dev Key とセットで必要 |
 
-`APPSFLYER_DEV_KEY` だけエクスポートした場合、`apply-cloud-secrets.sh` は `APPLE_APP_ID` を `id0000000000` にしますが、**実際の UDL 検証では正しい App ID を設定してください**。
+iOS と Android は **別アプリ登録のため Dev Key も別**です。`apply-cloud-secrets.sh` は片方だけ設定されていれば、そのプラットフォーム用ファイルだけ生成します。
+
+`APPSFLYER_DEV_KEY_IOS` のみ設定した場合、`APPLE_APP_ID` 未設定時は `id0000000000` になりますが、**UDL 検証では正しい App ID を設定してください**。
 
 手動でも可（[SETUP.md](./SETUP.md)）:
 
@@ -58,7 +61,8 @@
 ## クイックセットアップ例
 
 ```bash
-export APPSFLYER_DEV_KEY='（ダッシュボードの Dev Key）'
+export APPSFLYER_DEV_KEY_IOS='（iOS アプリの Dev Key）'
+export APPSFLYER_DEV_KEY_ANDROID='（Android アプリの Dev Key）'
 export APPLE_APP_ID='id（AppsFlyer に登録した iOS App ID）'
 export ANDROID_SDK_ROOT="$HOME/Library/Android/sdk"   # 環境に合わせる
 

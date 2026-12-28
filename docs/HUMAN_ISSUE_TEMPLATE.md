@@ -11,7 +11,7 @@ UDL 動作確認動画を撮るために、以下をお願いします。
 ### 1. AppsFlyer ダッシュボード
 
 - [ ] 本リポジトリ用の iOS / Android アプリを登録（Bundle ID: `com.tfandkusu.toludl`）
-- [ ] **Dev Key** を Cloud Agent のシークレットまたは Issue コメント（非公開メモ）で共有（リポジトリには載せない）
+- [ ] **Dev Key**（iOS 用・Android 用は別）をローカル環境変数 `APPSFLYER_DEV_KEY_IOS` / `APPSFLYER_DEV_KEY_ANDROID` または gitignore ファイルで設定（リポジトリには載せない）
 - [ ] iOS **Apple App ID**（数字のみ）を共有
 - [ ] OneLink テンプレートを作成し、サブドメイン（例: `xxxxx.onelink.me`）を決定
 

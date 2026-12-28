@@ -19,7 +19,8 @@ check() {
 echo "=== TryOneLinkUDL agent environment ==="
 
 check test -n "${GH_TOKEN:-}"
-check test -n "${APPSFLYER_DEV_KEY:-}"
+check test -n "${APPSFLYER_DEV_KEY_IOS:-}"
+check test -n "${APPSFLYER_DEV_KEY_ANDROID:-}"
 check command -v gh >/dev/null
 check command -v xcodebuild >/dev/null
 check test -x "$ROOT/scripts/gh-create-human-issue.sh"
