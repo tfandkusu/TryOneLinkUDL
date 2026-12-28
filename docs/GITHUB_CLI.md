@@ -1,0 +1,53 @@
+# GitHub CLI（`gh`）と Issue 操作
+
+クラウドエージェントが **Human 依頼**や **UDL 検証報告**の Issue を作成するために `gh` を使います。
+
+## 前提
+
+1. **Cloud Agent 環境**に `GH_TOKEN` を登録する（repo スコープで `issues: write` が必要）。
+2. セッション内で `gh` がそのトークンを使うよう、起動時にエクスポートされるか、`gh auth login --with-token` で読み込まれること。
+
+確認:
+
+```bash
+test -n "${GH_TOKEN:-}" && echo "GH_TOKEN is set" || echo "GH_TOKEN is missing"
+gh auth status
+```
+
+`Resource not accessible by integration` が出る場合は、Cursor 連携トークンではなく **あなたが発行した PAT / fine-grained token を `GH_TOKEN` として渡す**必要があります。
+
+## Human Issue（AppsFlyer 初期設定）
+
+```bash
+./scripts/gh-create-human-issue.sh
+```
+
+または:
+
+```bash
+gh issue create -R tfandkusu/TryOneLinkUDL \
+  --label Human \
+  --title "Human: AppsFlyer / OneLink の初期設定" \
+  --body-file docs/HUMAN_ISSUE_TEMPLATE.md
+```
+
+## UDL 検証 Issue（動画投稿先）
+
+マージ後のテンプレート URL（Web UI）:
+
+- iOS: `https://github.com/tfandkusu/TryOneLinkUDL/issues/new?template=udl_verification_ios.yml`
+- Android: `https://github.com/tfandkusu/TryOneLinkUDL/issues/new?template=udl_verification_android.yml`
+
+CLI でタイトルのみ指定して作成し、本文に動画を貼る例:
+
+```bash
+gh issue create -R tfandkusu/TryOneLinkUDL \
+  --title "UDL 動作確認レポート（iOS）" \
+  --body-file docs/ISSUE_VERIFICATION_DRAFT.md
+```
+
+## ラベル一覧
+
+```bash
+gh label list -R tfandkusu/TryOneLinkUDL
+```

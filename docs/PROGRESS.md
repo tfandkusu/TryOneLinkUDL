@@ -4,7 +4,7 @@
 
 - iOS / Android サンプルアプリ（`com.tfandkusu.toludl`、UDL `deep_link_value` = `toludl://open?campaign_code=…`）
 - ビルド検証: ローカル + GitHub Actions（[PR #1](https://github.com/tfandkusu/TryOneLinkUDL/pull/1) CI グリーン）
-- シナリオ 3（ランチャー起動）の iOS 画面録画（キー未設定時の「未取得」表示）
+- iOS 暫定録画: `/opt/cursor/artifacts/ios-custom-scheme-direct-and-launcher.mp4`（`toludl://` Direct + ランチャー未取得）
 
 ## ブロック中
 
@@ -14,6 +14,6 @@
 
 ## 次のステップ（Human 完了後）
 
-1. `Secrets.xcconfig` / `local.properties` に Dev Key を設定（リポジトリ外）
-2. entitlements / manifest の OneLink ホストを実値に更新
-3. 3 シナリオを録画し「UDL 動作確認レポート」Issue に動画を添付
+1. `./scripts/apply-cloud-secrets.sh`（Cloud Agent シークレット）
+2. OneLink 経由 UDL でシナリオ 1–3 を iOS / Android それぞれ録画
+3. [iOS](https://github.com/tfandkusu/TryOneLinkUDL/issues/new?template=udl_verification_ios.yml) / [Android](https://github.com/tfandkusu/TryOneLinkUDL/issues/new?template=udl_verification_android.yml) 検証 Issue に動画を添付
