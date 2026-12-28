@@ -36,6 +36,16 @@ gh issue create -R tfandkusu/TryOneLinkUDL \
   --body-file docs/HUMAN_ISSUE_TEMPLATE.md
 ```
 
+## Human Issue（検証 OS: macOS / Ubuntu）
+
+[goal.md](../goal.md) のとおり、検証・録画を **macOS と Ubuntu のどちらで実行するか**迷ったときに人間へ確認する Issue。
+
+```bash
+./scripts/gh-create-platform-issue.sh
+```
+
+Web: https://github.com/tfandkusu/TryOneLinkUDL/issues/new?template=human_cloud_platform.yml （本文は [HUMAN_ISSUE_PLATFORM.md](./HUMAN_ISSUE_PLATFORM.md)）
+
 ## UDL 検証 Issue（動画投稿先）
 
 マージ後のテンプレート URL（Web UI）:
