@@ -48,6 +48,15 @@ Web: https://github.com/tfandkusu/TryOneLinkUDL/issues/new?template=human_cloud_
 
 ## UDL 検証 Issue（動画投稿先）
 
+`GH_TOKEN` がある場合（動画が `/opt/cursor/artifacts/` にある想定）:
+
+```bash
+./scripts/gh-create-verification-ios-issue.sh
+./scripts/gh-create-verification-android-issue.sh
+```
+
+環境変数 `VIDEO_SCENARIO1` などでパスを上書き可能。シナリオ 1 未実施のときは iOS スクリプトは 2・3 のみ添付。
+
 マージ後のテンプレート URL（Web UI）:
 
 - iOS: `https://github.com/tfandkusu/TryOneLinkUDL/issues/new?template=udl_verification_ios.yml`

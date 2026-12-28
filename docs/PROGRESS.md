@@ -13,7 +13,8 @@
 
 - [#1 マージ済み](https://github.com/tfandkusu/TryOneLinkUDL/pull/1)。Issue 作成は環境の **`GH_TOKEN`** + `./scripts/gh-create-human-issue.sh`（[GITHUB_CLI.md](./GITHUB_CLI.md)）。未設定セッションでは 403
 - `APPSFLYER_DEV_KEY` 未設定 → **OneLink 経由の UDL（シナリオ 1・2 本番）** は未実施
-- macOS クラウド VM では Android エミュレータが HVF 制約で起動不可（Ubuntu/KVM または実機が必要）
+- macOS クラウド VM では Android エミュレータが HVF 制約で起動不可 → `./scripts/record-android-scenario2-3.sh` は **Ubuntu/KVM** 用
+- Ubuntu KVM 可否は別 VM ワーカーで調査中
 
 ## 次のステップ（Human 完了後）
 
