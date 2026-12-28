@@ -65,6 +65,7 @@
 - 初期状態ではクラウドエージェントの設定も、AppsFlyer への登録も行っていない。
 - あなたができないことは、人間に依頼することができる
 - 人間への依頼方法は Issue を追加することによって行う
+- Issue の作成・更新はシェルで **`gh` コマンド**を使う（例: `gh issue create`、`gh issue comment`）。Cloud Agent 付属の GitHub MCP（cursor-github）は Issue の参照・検索のみで、作成 API はない。
 - Issue には `Human` ラベルをつける
 - **Cloud Agent の実行 OS（macOS / Ubuntu）**をどちらにするか迷うときは、人間に選んでもらってよい（チャットでの質問でも、Human Issue での確認でもよい）。例: iOS のビルド・シミュレータ録画は macOS、Android エミュレータの KVM 録画は Ubuntu が向きやすい。
 
