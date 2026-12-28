@@ -2,6 +2,8 @@
 
 前提: [docs/SETUP.md](./SETUP.md)、AppsFlyer Dev Key 設定済み、[docs/ONELINK.md](./ONELINK.md) の URI 形式。
 
+**実行環境**: iOS は macOS クラウド VM、Android エミュレータ録画は Ubuntu（KVM）が向きやすい。エージェントは迷ったら [goal.md](../goal.md) のとおり **macOS / Ubuntu のどちらで動かすか人間に確認してよい**。
+
 ## テスト用 OneLink
 
 `deep_link_value` に `toludl://open?campaign_code=ABC123` を URL エンコードして載せる。
