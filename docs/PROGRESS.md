@@ -8,8 +8,8 @@
 
 ## ブロック中
 
-- GitHub トークンに Issue 作成権限がないため、`Human` / 検証 Issue は **リポジトリの Issue テンプレート** から手動作成が必要（[PR #1 コメント](https://github.com/tfandkusu/TryOneLinkUDL/pull/1) に依頼済み）
-- AppsFlyer Dev Key・OneLink ホスト・署名情報が未設定のため、Deferred / Direct の実リンク検証と本番動画は未実施
+- [#1 マージ済み](https://github.com/tfandkusu/TryOneLinkUDL/pull/1)。エージェントは **Issue を自動作成できない**（403）ため、[Human テンプレート](https://github.com/tfandkusu/TryOneLinkUDL/issues/new?template=human_appsflyer_setup.yml) は **手動作成**が必要
+- `APPSFLYER_DEV_KEY` 未設定 → **OneLink 経由の UDL（シナリオ 1・2 本番）** は未実施
 - macOS クラウド VM では Android エミュレータが HVF 制約で起動不可（Ubuntu/KVM または実機が必要）
 
 ## 次のステップ（Human 完了後）
