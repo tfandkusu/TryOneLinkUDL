@@ -19,8 +19,8 @@ AppsFlyer **Unified Deep Linking (UDL)** の動作確認用サンプル（iOS / 
 
 ## 次のステップ
 
-1. [PR #1](https://github.com/tfandkusu/TryOneLinkUDL/pull/1) をマージ
-2. **Human** Issue テンプレートで AppsFlyer 設定を依頼
-3. [docs/CLOUD_AGENT_SECRETS.md](./docs/CLOUD_AGENT_SECRETS.md) で Dev Key を Cloud Agent に登録
+1. Cloud Agent に `GH_TOKEN`（issues 書き込み）と [AppsFlyer シークレット](./docs/CLOUD_AGENT_SECRETS.md) を登録
+2. `./scripts/gh-create-human-issue.sh` で **Human** Issue を作成（[docs/GITHUB_CLI.md](./docs/GITHUB_CLI.md)）
+3. Human Issue 完了後、エージェントが UDL 検証と動画 Issue 投稿まで継続
 
 [docs/SETUP.md](./docs/SETUP.md) 参照。
