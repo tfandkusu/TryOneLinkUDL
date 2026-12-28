@@ -21,6 +21,9 @@ if [[ -n "${APPSFLYER_DEV_KEY:-}" ]]; then
   if [[ -z "$SDK_DIR" && -d /opt/homebrew/share/android-commandlinetools ]]; then
     SDK_DIR=/opt/homebrew/share/android-commandlinetools
   fi
+  if [[ -z "$SDK_DIR" && -d "${HOME}/Library/Android/sdk" ]]; then
+    SDK_DIR="${HOME}/Library/Android/sdk"
+  fi
   cat >"$ROOT/android/local.properties" <<EOF
 sdk.dir=${SDK_DIR:-/usr/local/lib/android/sdk}
 appsflyer.dev.key=${APPSFLYER_DEV_KEY}

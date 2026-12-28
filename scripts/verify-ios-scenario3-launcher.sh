@@ -3,19 +3,24 @@
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 IOS="$ROOT/ios"
-SIM_NAME="${SIM_NAME:-iPhone 27.2}"
+SIM_NAME="${SIM_NAME:-iPhone 17}"
+SIM_OS="${SIM_OS:-26.2}"
 DERIVED="$HOME/Library/Developer/Xcode/DerivedData"
 
 cd "$IOS"
-xcodegen generate
-DEVELOPER_DIR="${DEVELOPER_DIR:-/Applications/Xcode-27.2.app/Contents/Developer}"
+if command -v xcodegen >/dev/null 2>&1; then
+  xcodegen generate
+fi
+DEVELOPER_DIR="${DEVELOPER_DIR:-$(xcode-select -p 2>/dev/null || true)}"
+[[ -n "$DEVELOPER_DIR" && -d "$DEVELOPER_DIR" ]] || DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer
+export DEVELOPER_DIR
 
 xcodebuild -project TryOneLinkUDL.xcodeproj -scheme TryOneLinkUDL \
-  -destination "platform=iOS Simulator,name=${SIM_NAME}" \
+  -destination "platform=iOS Simulator,name=${SIM_NAME},OS=${SIM_OS}" \
   -configuration Debug build
 
 APP="$(find "$DERIVED" -path '*TryOneLinkUDL*/Build/Products/Debug-iphonesimulator/TryOneLinkUDL.app' -maxdepth 6 2>/dev/null | head -1)"
-UDID="$(xcrun simctl list devices available | rg "${SIM_NAME// /.*}" -m1 | rg -o '[A-F0-9-]{36}' | head -1)"
+UDID="$("$(dirname "$0")/resolve-ios-sim-udid.sh")"
 [[ -n "$UDID" && -n "$APP" ]] || { echo "Simulator or .app not found" >&2; exit 1; }
 
 xcrun simctl boot "$UDID" 2>/dev/null || true

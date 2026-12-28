@@ -4,16 +4,17 @@
 
 - iOS / Android サンプルアプリ（`com.tfandkusu.toludl`、UDL `deep_link_value` = `toludl://open?campaign_code=…`）
 - ビルド検証: ローカル + GitHub Actions（[PR #1](https://github.com/tfandkusu/TryOneLinkUDL/pull/1) CI グリーン）
-- iOS 暫定録画（`./scripts/record-ios-scenario2-3.sh`）:
-  - `/opt/cursor/artifacts/ios-scenario2-custom-scheme-XYZ789.mp4`（シナリオ 2・カスタムスキーム）
-  - `/opt/cursor/artifacts/ios-scenario3-launcher-no-code.mp4`（シナリオ 3）
-- iOS 修正: SwiftUI `.onOpenURL` で `toludl://` を受信（PR #2 ブランチ）
+- **3 シナリオ録画**（ローカル `.artifacts/` または Cloud Agent の `/opt/cursor/artifacts/`）:
+  - `./scripts/record-ios-scenario1-onelink.sh` / `record-ios-scenario2-3.sh`
+  - `./scripts/record-android-scenario1-onelink.sh` / `record-android-scenario2-3.sh`（`REQUIRE_KVM=0` + エミュレータ or 実機）
+- **検証 Issue**:
+  - iOS: [#19](https://github.com/tfandkusu/TryOneLinkUDL/issues/19)（動画 3 本）
+  - Android: [#7](https://github.com/tfandkusu/TryOneLinkUDL/issues/7)（動画 3 本・更新済み）
+- `gh` **v2.99+** の `--attach` で動画投稿（`gh-create-verification-*.sh`）
 
 ## ブロック中
 
-- Issue 作成は環境の **`GH_TOKEN`** + `./scripts/gh-create-human-issue.sh`（[GITHUB_CLI.md](./GITHUB_CLI.md)）。未設定セッションでは 403
-- `APPSFLYER_DEV_KEY` 未設定 → **OneLink 経由の UDL（シナリオ 1・2 本番）** は未実施
-- **Android 録画**: 方針は **Ubuntu nested KVM**（別 Environment）。macOS 現行セッションではエミュレータ不可 → [KVM_UBUNTU_CLOUD_AGENT.md](./KVM_UBUNTU_CLOUD_AGENT.md)
+- 特になし（Human Issue は必要に応じてクローズ済みを参照）
 
 ## マージ済み
 

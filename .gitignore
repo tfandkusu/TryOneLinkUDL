@@ -19,3 +19,6 @@ android/.idea/
 
 # macOS
 .DS_Store
+
+# 検証録画（Issue 添付用・コミットしない）
+.artifacts/

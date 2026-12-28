@@ -1,8 +1,13 @@
 #!/usr/bin/env bash
 # UDL 検証 Issue（Android）を作成（要 GH_TOKEN、動画パスは環境変数で指定）
 set -euo pipefail
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 REPO="tfandkusu/TryOneLinkUDL"
+ART="$("$(dirname "$0")/resolve-artifacts-dir.sh" "$ROOT")"
 
+if [[ -z "${GH_TOKEN:-}" ]]; then
+  GH_TOKEN="$(gh auth token 2>/dev/null || true)"
+fi
 if [[ -z "${GH_TOKEN:-}" ]]; then
   echo "GH_TOKEN is not set." >&2
   echo "Web: https://github.com/$REPO/issues/new?template=udl_verification_android.yml" >&2
@@ -11,8 +16,8 @@ fi
 export GH_TOKEN
 
 V1="${VIDEO_SCENARIO1:-}"
-V2="${VIDEO_SCENARIO2:-/opt/cursor/artifacts/android-scenario2-custom-scheme-XYZ789.mp4}"
-V3="${VIDEO_SCENARIO3:-/opt/cursor/artifacts/android-scenario3-launcher-no-code.mp4}"
+V2="${VIDEO_SCENARIO2:-$ART/android-scenario2-custom-scheme-XYZ789.mp4}"
+V3="${VIDEO_SCENARIO3:-$ART/android-scenario3-launcher-no-code.mp4}"
 
 BODY_FILE="$(mktemp)"
 cat >"$BODY_FILE" <<EOF
