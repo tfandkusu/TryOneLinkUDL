@@ -39,19 +39,16 @@ gh auth status
 
 本文: [HUMAN_ISSUE_GH_TOKEN.md](./HUMAN_ISSUE_GH_TOKEN.md)
 
-## Human Issue（AppsFlyer 初期設定）
+## Human Issue（AppsFlyer / OneLink）
+
+**1 Issue = 1 依頼**。[HUMAN_ISSUE_TEMPLATE.md](./HUMAN_ISSUE_TEMPLATE.md) の表を参照。
 
 ```bash
-./scripts/gh-create-human-issue.sh
-```
-
-または:
-
-```bash
-gh issue create -R tfandkusu/TryOneLinkUDL \
-  --label Human \
-  --title "Human: AppsFlyer / OneLink の初期設定" \
-  --body-file docs/HUMAN_ISSUE_TEMPLATE.md
+./scripts/gh-create-human-appsflyer-register.sh
+./scripts/gh-create-human-appsflyer-dev-key.sh
+./scripts/gh-create-human-apple-app-id.sh
+./scripts/gh-create-human-onelink-template.sh
+./scripts/gh-create-human-onelink-test-url.sh
 ```
 
 ## Human Issue（検証 OS: macOS / Ubuntu）

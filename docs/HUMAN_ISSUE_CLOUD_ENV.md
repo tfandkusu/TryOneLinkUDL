@@ -20,7 +20,7 @@
 | 内容 | Issue |
 | --- | --- |
 | `GH_TOKEN` の登録 | [#15](https://github.com/tfandkusu/TryOneLinkUDL/issues/15) |
-| AppsFlyer Dev Key / Apple App ID | [#12](https://github.com/tfandkusu/TryOneLinkUDL/issues/12) |
+| AppsFlyer Dev Key / Apple App ID | 各 Human Issue（[HUMAN_ISSUE_TEMPLATE.md](./HUMAN_ISSUE_TEMPLATE.md)） |
 | 検証 OS の選択 | [#11](https://github.com/tfandkusu/TryOneLinkUDL/issues/11) |
 
 認証情報はリポジトリにコミットしないでください（[CLOUD_AGENT_SECRETS.md](./CLOUD_AGENT_SECRETS.md)）。

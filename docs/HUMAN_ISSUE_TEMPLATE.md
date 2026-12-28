@@ -1,34 +1,15 @@
-<!-- エージェントが GitHub Issue 作成時に参照。コミット用テンプレート -->
+<!-- 旧「一式」テンプレート。新規は 1 Issue 1 依頼の個別ファイルを使う -->
 
-# Human: AppsFlyer / OneLink 初期設定
+# Human Issue（AppsFlyer / OneLink）
 
-**ラベル:** `Human`
+**1 Issue = 1 依頼**です。まとめて書かず、次のどれか 1 本だけ起票してください。
 
-## 依頼内容
+| 内容 | 本文 | 作成スクリプト |
+| --- | --- | --- |
+| AppsFlyer にアプリ登録 | [HUMAN_ISSUE_APPSFLYER_REGISTER.md](./HUMAN_ISSUE_APPSFLYER_REGISTER.md) | `./scripts/gh-create-human-appsflyer-register.sh` |
+| Dev Key シークレット | [HUMAN_ISSUE_APPSFLYER_DEV_KEY.md](./HUMAN_ISSUE_APPSFLYER_DEV_KEY.md) | `./scripts/gh-create-human-appsflyer-dev-key.sh` |
+| Apple App ID シークレット | [HUMAN_ISSUE_APPLE_APP_ID.md](./HUMAN_ISSUE_APPLE_APP_ID.md) | `./scripts/gh-create-human-apple-app-id.sh` |
+| OneLink テンプレート | [HUMAN_ISSUE_ONELINK_TEMPLATE.md](./HUMAN_ISSUE_ONELINK_TEMPLATE.md) | `./scripts/gh-create-human-onelink-template.sh` |
+| テスト OneLink URL 共有 | [HUMAN_ISSUE_ONELINK_TEST_URL.md](./HUMAN_ISSUE_ONELINK_TEST_URL.md) | `./scripts/gh-create-human-onelink-test-url.sh` |
 
-UDL 動作確認動画を撮るために、以下をお願いします。
-
-### 1. AppsFlyer ダッシュボード
-
-- [ ] 本リポジトリ用の iOS / Android アプリを登録（Bundle ID: `com.tfandkusu.toludl`）
-- [ ] **Dev Key** を Cloud Agent のシークレットまたは Issue コメント（非公開メモ）で共有（リポジトリには載せない）
-- [ ] iOS **Apple App ID**（数字のみ）を共有
-- [ ] OneLink テンプレートを作成し、サブドメイン（例: `xxxxx.onelink.me`）を決定
-
-### 2. リンクパラメータ
-
-テスト用 OneLink に次を含める（[docs/ONELINK.md](./docs/ONELINK.md) 参照）:
-
-- `deep_link_value=toludl://open?campaign_code=ABC123`（URL エンコードして OneLink に載せる）
-
-### 3. ネイティブ設定の反映
-
-エージェントが適用できるよう、以下を Issue で教えてください:
-
-- OneLink ホスト（`SUBDOMAIN.onelink.me`）
-- iOS: Apple Developer Team ID（Associated Domains / 署名用）
-- Android: デバッグ / リリースの SHA-256 フィンガープリント（App Links 検証用）
-
-### 4. 完了の連絡
-
-上記が済んだらこの Issue にコメントしてください。エージェントがシークレット配置・マニフェスト更新・3 シナリオの録画と検証 Issue を行います。
+認証情報はリポジトリにコミットしない（[CLOUD_AGENT_SECRETS.md](./CLOUD_AGENT_SECRETS.md)）。
