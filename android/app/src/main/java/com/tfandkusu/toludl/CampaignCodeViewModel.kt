@@ -1,4 +1,4 @@
-package com.tfandkusu.tryonelinkudl
+package com.tfandkusu.toludl
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope

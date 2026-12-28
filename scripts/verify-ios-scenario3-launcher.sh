@@ -20,5 +20,5 @@ UDID="$(xcrun simctl list devices available | rg "${SIM_NAME// /.*}" -m1 | rg -o
 
 xcrun simctl boot "$UDID" 2>/dev/null || true
 xcrun simctl install "$UDID" "$APP"
-xcrun simctl launch "$UDID" com.tfandkusu.tryonelinkudl
+xcrun simctl launch "$UDID" com.tfandkusu.toludl
 echo "Launched on $SIM_NAME ($UDID). Expect「キャンペーンコードは取得できませんでした」within ~2s."

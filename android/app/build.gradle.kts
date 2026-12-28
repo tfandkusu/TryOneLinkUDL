@@ -17,11 +17,11 @@ fun requiredLocalProperty(name: String, defaultValue: String = ""): String =
     localProperties.getProperty(name)?.trim().orEmpty().ifEmpty { defaultValue }
 
 android {
-    namespace = "com.tfandkusu.tryonelinkudl"
+    namespace = "com.tfandkusu.toludl"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.tfandkusu.tryonelinkudl"
+        applicationId = "com.tfandkusu.toludl"
         minSdk = 26
         targetSdk = 35
         versionCode = 1

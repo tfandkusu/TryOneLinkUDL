@@ -13,7 +13,7 @@ body:
     attributes:
       label: AppsFlyer ダッシュボード
       options:
-        - label: iOS / Android アプリ登録（Bundle ID `com.tfandkusu.tryonelinkudl`）
+        - label: iOS / Android アプリ登録（Bundle ID `com.tfandkusu.toludl`）
         - label: Dev Key をエージェントに共有
         - label: iOS Apple App ID（数字）を共有
         - label: OneLink テンプレート作成（サブドメイン決定）
@@ -27,8 +27,8 @@ body:
   - type: textarea
     id: test_link
     attributes:
-      label: テスト用 OneLink URL（deep_link_sub1 付き）
-      description: 例 `https://....onelink.me/...?...&deep_link_sub1=ABC123`
+      label: テスト用 OneLink URL（deep_link_value に toludl URI）
+      description: 例 `...&deep_link_value=toludl%3A%2F%2Fopen%3Fcampaign_code%3DABC123`
   - type: textarea
     id: signing
     attributes:

@@ -29,6 +29,17 @@
 	<string>$(APPSFLYER_DEV_KEY)</string>
 	<key>AppleAppID</key>
 	<string>$(APPLE_APP_ID)</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>com.tfandkusu.toludl</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>toludl</string>
+			</array>
+		</dict>
+	</array>
 	<key>UILaunchScreen</key>
 	<dict/>
 	<key>UISupportedInterfaceOrientations</key>

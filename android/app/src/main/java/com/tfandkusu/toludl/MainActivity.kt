@@ -1,5 +1,6 @@
-package com.tfandkusu.tryonelinkudl
+package com.tfandkusu.toludl
 
+import android.content.Intent
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -35,11 +36,24 @@ class MainActivity : ComponentActivity() {
         app.onDeepLink = { result -> handleDeepLink(result) }
         app.startAppsFlyer()
 
+        handleViewIntent(intent)
+
         setContent {
             MaterialTheme {
                 CampaignScreen(viewModel)
             }
         }
+    }
+
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        setIntent(intent)
+        handleViewIntent(intent)
+    }
+
+    private fun handleViewIntent(intent: Intent?) {
+        val uri = intent?.data?.toString() ?: return
+        CampaignCode.parseFromDeepLinkValue(uri)?.let { viewModel.applyDeepLink(it) }
     }
 
     private fun handleDeepLink(result: DeepLinkResult) {

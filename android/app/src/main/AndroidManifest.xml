@@ -6,7 +6,7 @@
     <application
         android:name=".TryOneLinkApplication"
         android:allowBackup="true"
-        android:label="TryOneLink UDL"
+        android:label="ToL UDL"
         android:supportsRtl="true"
         android:theme="@android:style/Theme.Material.Light.NoActionBar">
         <activity
@@ -17,14 +17,13 @@
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
-            <!-- AppsFlyer OneLink App Links: YOUR_SUBDOMAIN をダッシュボードの値に置き換える -->
-            <intent-filter android:autoVerify="true">
+            <intent-filter>
                 <action android:name="android.intent.action.VIEW" />
                 <category android:name="android.intent.category.DEFAULT" />
                 <category android:name="android.intent.category.BROWSABLE" />
                 <data
-                    android:host="YOUR_SUBDOMAIN.onelink.me"
-                    android:scheme="https" />
+                    android:host="open"
+                    android:scheme="toludl" />
             </intent-filter>
         </activity>
     </application>

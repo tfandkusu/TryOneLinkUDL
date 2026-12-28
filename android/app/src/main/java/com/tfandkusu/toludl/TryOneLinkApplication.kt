@@ -1,4 +1,4 @@
-package com.tfandkusu.tryonelinkudl
+package com.tfandkusu.toludl
 
 import android.app.Application
 import com.appsflyer.AppsFlyerLib

@@ -10,7 +10,7 @@ UDL 動作確認動画を撮るために、以下をお願いします。
 
 ### 1. AppsFlyer ダッシュボード
 
-- [ ] 本リポジトリ用の iOS / Android アプリを登録（Bundle ID: `com.tfandkusu.tryonelinkudl`）
+- [ ] 本リポジトリ用の iOS / Android アプリを登録（Bundle ID: `com.tfandkusu.toludl`）
 - [ ] **Dev Key** を Cloud Agent のシークレットまたは Issue コメント（非公開メモ）で共有（リポジトリには載せない）
 - [ ] iOS **Apple App ID**（数字のみ）を共有
 - [ ] OneLink テンプレートを作成し、サブドメイン（例: `xxxxx.onelink.me`）を決定
@@ -19,7 +19,7 @@ UDL 動作確認動画を撮るために、以下をお願いします。
 
 テスト用 OneLink に次を含める（[docs/ONELINK.md](./docs/ONELINK.md) 参照）:
 
-- `deep_link_sub1=ABC123`（任意の 6 桁英数字）
+- `deep_link_value=toludl://open?campaign_code=ABC123`（URL エンコードして OneLink に載せる）
 
 ### 3. ネイティブ設定の反映
 

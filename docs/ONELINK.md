@@ -1,32 +1,41 @@
-# OneLink / UDL 設計
+# OneLink / UDL 設計（goal.md 合意仕様）
 
 ## キャンペーンコード
 
-- 形式: 大文字英字または数字のみ、**6 桁**（例: `PROMO1` は不可、`PR0M01` は可）
-- OneLink パラメータ: **`deep_link_sub1`** に載せる（Deferred / Direct とも UDL で取得可能）
-- 代替として `deep_link_value` に同形式の文字列だけを入れてもアプリは認識する
+- 形式: 大文字英字または数字のみ、**6 桁**
+- アプリ ID: `com.tfandkusu.toludl`（iOS Bundle ID / Android `applicationId`）
 
-### サンプル URL
+## `deep_link_value`（カスタムスキーム URI）
 
-`pid` や `c` はアトリビューション用。アプリが読むのは `deep_link_sub1` のみ。
+Universal Links / App Links は**必須にしない**。UDL の `deep_link_value` に次の URI を載せる。
 
 ```
-https://YOUR_SUBDOMAIN.onelink.me/ABCD?pid=af_test&c=udl_demo&deep_link_sub1=ABC123
+toludl://open?campaign_code=ABC123
+```
+
+| 要素 | 値 |
+| --- | --- |
+| スキーム | `toludl` |
+| ホスト | `open`（パス `/open` 相当） |
+| クエリ | `campaign_code` = 6 桁英数字 |
+
+### OneLink URL 例
+
+`deep_link_value` は URL エンコードされる。
+
+```
+https://<SUBDOMAIN>.onelink.me/<TEMPLATE>?pid=af_test&c=udl_demo&deep_link_value=toludl%3A%2F%2Fopen%3Fcampaign_code%3DABC123
 ```
 
 ## アプリ側の挙動
 
 | シナリオ | 期待表示 |
 | --- | --- |
-| インストール済み + リンク起動 | `ABC123` などコード表示 |
-| 未インストール + リンク → インストール → 初回起動（Deferred） | 同上 |
-| ランチャーアイコン起動 | 「キャンペーンコードは取得できませんでした」 |
+| Deferred / Direct（UDL） | `ABC123` |
+| カスタムスキーム直接起動 | 同上 |
+| ランチャー起動 | 「キャンペーンコードは取得できませんでした」 |
 
-## ダッシュボード作業（人間）
+## 動画 Issue（成果物）
 
-1. OneLink テンプレートを作成し iOS / Android のアプリ ID・パッケージを紐付け
-2. 上記サブドメインを entitlements（iOS）と `AndroidManifest` の App Links に反映
-3. iOS Universal Links / Android App Links の検証（AppsFlyer の手順に従う）
-4. **ストア未公開**のため、Deferred 確認は AppsFlyer のテスト手順（リンククリック後に開発ビルドを端末へインストール）で代替
-
-詳細は [AppsFlyer: Unified Deep Linking](https://dev.appsflyer.com/hc/docs/unified-deep-linking-udl) を参照。
+- **iOS 用・Android 用で Issue を2つ**作成する
+- 各 Issue に **3 シナリオすべて**の証跡（動画はシナリオごとに最大 3 本可）

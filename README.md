@@ -1,29 +1,26 @@
-# TryOneLinkUDL
+# TryOneLinkUDL（ToL UDL）
 
-AppsFlyer **Unified Deep Linking (UDL)** の動作確認用サンプルアプリ（iOS / Android）。
+AppsFlyer **Unified Deep Linking (UDL)** の動作確認用サンプル（iOS / Android）。仕様は [goal.md](./goal.md)。
 
-## ゴール
+## 要点
 
-[goal.md](./goal.md) に記載のユーザシナリオを満たすこと:
+- アプリ ID: `com.tfandkusu.toludl`
+- UDL の `deep_link_value`: `toludl://open?campaign_code=ABC123`（6 桁 `[A-Z0-9]`）
+- カスタムスキームのみ（Universal Links / App Links 非必須）
 
-- OneLink 経由で **6 桁のキャンペーンコード**（`deep_link_sub1`）を受け取って画面に表示する
-- ランチャー起動時は取得できなかった旨を表示する
-
-## リポジトリ構成
+## 構成
 
 | パス | 内容 |
 | --- | --- |
 | `ios/` | SwiftUI + AppsFlyer iOS SDK |
 | `android/` | Jetpack Compose + AppsFlyer Android SDK |
-| `docs/ONELINK.md` | リンクパラメータ設計 |
-| `docs/SETUP.md` | ビルド手順 |
+| `docs/ONELINK.md` | リンク設計 |
+| `docs/VERIFICATION.md` | 検証・動画 Issue 手順 |
 
-## クイックスタート
+## 次のステップ
 
-人間が AppsFlyer / OneLink をまだ設定していない場合は、まず [Human 向け Issue](https://github.com/tfandkusu/TryOneLinkUDL/issues) を確認してください。
+1. [PR #1](https://github.com/tfandkusu/TryOneLinkUDL/pull/1) をマージ
+2. **Human** Issue テンプレートで AppsFlyer 設定を依頼
+3. [docs/CLOUD_AGENT_SECRETS.md](./docs/CLOUD_AGENT_SECRETS.md) で Dev Key を Cloud Agent に登録
 
-設定後は [docs/SETUP.md](./docs/SETUP.md) に従ってビルドします。Cloud Agent で Dev Key を渡す場合は [docs/CLOUD_AGENT_SECRETS.md](./docs/CLOUD_AGENT_SECRETS.md) を参照してください。検証手順は [docs/VERIFICATION.md](./docs/VERIFICATION.md) です。
-
-## ライセンス
-
-[LICENSE](./LICENSE)
+[docs/SETUP.md](./docs/SETUP.md) 参照。

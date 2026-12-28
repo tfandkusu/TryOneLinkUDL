@@ -25,6 +25,20 @@ final class AppDelegate: NSObject, UIApplicationDelegate {
         guard AppsFlyerConfig.isConfigured else { return }
         AppsFlyerLib.shared().start()
     }
+
+    func application(
+        _ app: UIApplication,
+        open url: URL,
+        options: [UIApplication.OpenURLOptionsKey: Any] = [:]
+    ) -> Bool {
+        guard let code = CampaignCode.parse(fromDeepLinkValue: url.absoluteString) else {
+            return false
+        }
+        Task { @MainActor in
+            campaignCodeStore?.applyDeepLinkCampaignCode(code)
+        }
+        return true
+    }
 }
 
 extension AppDelegate: DeepLinkDelegate {

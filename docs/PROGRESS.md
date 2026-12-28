@@ -2,7 +2,7 @@
 
 ## 完了
 
-- iOS / Android サンプルアプリ（AppsFlyer UDL + `deep_link_sub1` パース）
+- iOS / Android サンプルアプリ（`com.tfandkusu.toludl`、UDL `deep_link_value` = `toludl://open?campaign_code=…`）
 - ビルド検証: ローカル + GitHub Actions（[PR #1](https://github.com/tfandkusu/TryOneLinkUDL/pull/1) CI グリーン）
 - シナリオ 3（ランチャー起動）の iOS 画面録画（キー未設定時の「未取得」表示）
 
