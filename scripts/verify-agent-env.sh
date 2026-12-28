@@ -35,4 +35,12 @@ if [[ $warn -eq 0 ]]; then
   exit 0
 fi
 echo "$warn check(s) failed. See docs/GITHUB_CLI.md and docs/CLOUD_AGENT_SECRETS.md"
+if [[ -z "${GH_TOKEN:-}" ]]; then
+  cat <<'EOF'
+GH_TOKEN 未設定時は Web から Issue を作成できます:
+  https://github.com/tfandkusu/TryOneLinkUDL/issues/new?template=human_appsflyer_setup.yml
+  https://github.com/tfandkusu/TryOneLinkUDL/issues/new?template=human_android_device.yml
+  https://github.com/tfandkusu/TryOneLinkUDL/issues/new?template=udl_verification_ios.yml
+EOF
+fi
 exit 1
