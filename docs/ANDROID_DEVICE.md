@@ -17,6 +17,15 @@ REQUIRE_KVM=0 ./scripts/record-android-scenario2-3.sh
 
 macOS クラウド VM でも **adb 接続の実機** があれば上記でシナリオ 2・3 を録画できます（Human テンプレート: `human_android_device.yml`）。
 
+## nested KVM（Cloud Agent・確定方針）
+
+Android エミュレータ録画は **Ubuntu + `virtualization: nested`** の別 Environment で行います。手順は [KVM_UBUNTU_CLOUD_AGENT.md](./KVM_UBUNTU_CLOUD_AGENT.md)。
+
+```bash
+./scripts/verify-kvm-android-env.sh
+REQUIRE_KVM=1 ./scripts/record-android-scenario2-3.sh
+```
+
 ## その他
 
 1. **実機**: USB / ワイヤレス adb で `record-android-scenario2-3.sh`（`REQUIRE_KVM=0`）
