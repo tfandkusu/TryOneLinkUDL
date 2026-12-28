@@ -3,8 +3,12 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-ENV_FILE="${TOLUDL_ANDROID_ENV:-$HOME/.toludl-android-env.sh}"
-export ANDROID_SDK_ROOT="${ANDROID_SDK_ROOT:-$HOME/android-sdk}"
+HOME_DIR="${HOME:-$(eval echo "~$(whoami)")}"
+ENV_FILE="${TOLUDL_ANDROID_ENV:-$HOME_DIR/.toludl-android-env.sh}"
+# ビルドポッドで ANDROID_SDK_ROOT=/opt/... が入っていると権限エラーになるため上書き
+if [[ -z "${ANDROID_SDK_ROOT:-}" || "$ANDROID_SDK_ROOT" == /opt/* ]]; then
+  export ANDROID_SDK_ROOT="$HOME_DIR/android-sdk"
+fi
 export ANDROID_HOME="$ANDROID_SDK_ROOT"
 CMDLINE_TOOLS_ZIP="commandlinetools-linux-11076708_latest.zip"
 CMDLINE_TOOLS_URL="https://dl.google.com/android/repository/${CMDLINE_TOOLS_ZIP}"
