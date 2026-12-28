@@ -10,6 +10,7 @@
 | --- | --- |
 | `APPSFLYER_DEV_KEY` | AppsFlyer Dev Key |
 | `APPLE_APP_ID` | iOS App Store ID（数字のみ、プレフィックス `id` なしでも可） |
+| `ONELINK_SUBDOMAIN` | OneLink のサブドメイン部分（例: `abcd1234` → `abcd1234.onelink.me`） |
 
 ## 2. エージェント実行時
 
