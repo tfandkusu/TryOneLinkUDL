@@ -38,7 +38,10 @@ SDKM="$ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager"
 AVDM="$ANDROID_SDK_ROOT/cmdline-tools/latest/bin/avdmanager"
 export PATH="$ANDROID_SDK_ROOT/platform-tools:$ANDROID_SDK_ROOT/emulator:$PATH"
 
-yes | "$SDKM" --licenses >/dev/null
+# pipefail だと yes の SIGPIPE(141) でスクリプト全体が失敗する
+set +o pipefail
+yes | "$SDKM" --licenses >/dev/null 2>&1 || true
+set -o pipefail
 "$SDKM" --install \
   "platform-tools" \
   "emulator" \
