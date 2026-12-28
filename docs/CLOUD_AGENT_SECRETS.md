@@ -9,7 +9,8 @@
 | 名前 | 用途 |
 | --- | --- |
 | `GH_TOKEN` | GitHub PAT 等（`issues: write`）。`gh` で Human / 検証 Issue を作成（[GITHUB_CLI.md](./GITHUB_CLI.md)） |
-| `APPSFLYER_DEV_KEY` | AppsFlyer Dev Key |
+| `APPSFLYER_DEV_KEY_IOS` | iOS アプリ用 AppsFlyer Dev Key |
+| `APPSFLYER_DEV_KEY_ANDROID` | Android アプリ用 AppsFlyer Dev Key |
 | `APPLE_APP_ID` | iOS App Store ID（数字のみ、プレフィックス `id` なしでも可） |
 
 ## 2. エージェント実行時

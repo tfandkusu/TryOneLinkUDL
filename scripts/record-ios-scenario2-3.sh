@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # シナリオ 2（カスタムスキーム Direct）と 3（ランチャー）をシミュレータで録画する。
-# OneLink 本番 UDL は APPSFLYER_DEV_KEY 設定後に別途シナリオ 1–2 を録画すること。
+# OneLink 本番 UDL は APPSFLYER_DEV_KEY_IOS 設定後に別途シナリオ 1–2 を録画すること。
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 ART="/opt/cursor/artifacts"

@@ -34,5 +34,5 @@ GH_TOKEN=… ./scripts/gh-create-verification-android-issue.sh \
 ## 注意
 
 - nested なし Ubuntu では `/dev/kvm` がなく、録画スクリプトは即終了します（[ANDROID_DEVICE.md](./ANDROID_DEVICE.md)）
-- `APPSFLYER_DEV_KEY` は Cloud Agent シークレットで注入し、コミットしません
+- `APPSFLYER_DEV_KEY_ANDROID`（および iOS 用は `APPSFLYER_DEV_KEY_IOS`）は環境変数で注入し、コミットしません
 - Issue 作成には `GH_TOKEN`（issues 書き込み）が必要です（[GITHUB_CLI.md](./GITHUB_CLI.md)）

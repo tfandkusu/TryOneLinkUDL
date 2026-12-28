@@ -12,7 +12,7 @@
 ## ブロック中
 
 - Issue 作成は環境の **`GH_TOKEN`** + `./scripts/gh-create-human-issue.sh`（[GITHUB_CLI.md](./GITHUB_CLI.md)）。未設定セッションでは 403
-- `APPSFLYER_DEV_KEY` 未設定 → **OneLink 経由の UDL（シナリオ 1・2 本番）** は未実施
+- `APPSFLYER_DEV_KEY_IOS` / `APPSFLYER_DEV_KEY_ANDROID` 未設定 → **OneLink 経由の UDL（シナリオ 1・2 本番）** は未実施
 - **Android 録画**: 方針は **Ubuntu nested KVM**（別 Environment）。macOS 現行セッションではエミュレータ不可 → [KVM_UBUNTU_CLOUD_AGENT.md](./KVM_UBUNTU_CLOUD_AGENT.md)
 
 ## マージ済み

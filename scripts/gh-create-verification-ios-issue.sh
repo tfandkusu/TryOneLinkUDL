@@ -25,7 +25,7 @@ cat >"$BODY_FILE" <<EOF
 | 2. Direct | $( [[ -f "$V2" ]] && echo '暫定: カスタムスキーム' || echo '未' ) | $V2 |
 | 3. ランチャー | $( [[ -f "$V3" ]] && echo '済' || echo '未' ) | $V3 |
 
-- OneLink 本番録画は \`APPSFLYER_DEV_KEY\` 設定後に更新予定
+- OneLink 本番録画は \`APPSFLYER_DEV_KEY_IOS\` 設定後に更新予定
 - 手順: [docs/VERIFICATION.md](./docs/VERIFICATION.md)
 EOF
 
