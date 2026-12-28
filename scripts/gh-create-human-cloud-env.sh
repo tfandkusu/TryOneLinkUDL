@@ -14,7 +14,7 @@ export GH_TOKEN
 
 gh issue create -R "$REPO" \
   --label Human \
-  --title "Human: Cloud Agent 環境とシークレットの整備" \
+  --title "Human: Cloud Agent の環境ビルドを成功させる" \
   --body-file "$ROOT/docs/HUMAN_ISSUE_CLOUD_ENV.md"
 
 echo "Created. See docs/HUMAN_ISSUE_CLOUD_ENV.md"

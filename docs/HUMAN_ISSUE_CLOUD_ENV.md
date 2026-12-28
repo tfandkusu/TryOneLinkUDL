@@ -1,39 +1,26 @@
 <!-- scripts/gh-create-human-cloud-env.sh が参照 -->
 
-# Human: Cloud Agent 環境とシークレットの整備
+# Human: Cloud Agent の環境ビルドを成功させる
 
 **ラベル:** `Human`
 
-## 背景
+## 依頼（この Issue でお願いすることは 1 点だけ）
 
-[goal.md](../goal.md) のとおり、初期状態では **クラウドエージェント用の Environment 整備**や **シークレット登録**は未実施です。エージェントが `docs/` や PR で環境設定を提案したあと、人間がダッシュボード側を揃えると次のセッションから再開しやすくなります。
+エージェントがリポジトリに追加・更新した **Cloud Agent 用 Environment 定義**（例: `.cursor/environment.json`、Ubuntu/KVM 用の別 Environment）を確認し、Cursor ダッシュボードで **環境ビルドを実行して成功**させてください。
 
-認証情報は **リポジトリにコミットしない**でください（[CLOUD_AGENT_SECRETS.md](./CLOUD_AGENT_SECRETS.md)）。
+- [環境一覧](https://cursor.com/dashboard/cloud-agents/environments)（リポジトリ `TryOneLinkUDL`）
+- **macOS / Ubuntu のどちらを使うか**は [#11](https://github.com/tfandkusu/TryOneLinkUDL/issues/11) の回答に沿ってください（未回答なら先に #11）。
 
-## お願い
+## 完了の連絡
 
-### 1. Cursor Cloud Agents の Environment
+ビルド成功後、この Issue に **ビルド ID または完了日時**を一言コメントしてください。
 
-- [ ] [環境一覧](https://cursor.com/dashboard/cloud-agents/environments)で本リポジトリ `TryOneLinkUDL` 用の Environment を確認（名前・リポジトリ紐付け）
-- [ ] エージェントが追加した `.cursor/environment.json`（または Ubuntu/KVM 用の別 Environment 定義）を確認し、**環境ビルドを実行して成功**させる
-- [ ] **検証 OS の方針**（macOS / Ubuntu など）は別 Issue「Human: 検証用 Cloud Agent を macOS / Ubuntu のどちらで動かすか」で選んだ内容に沿って Environment を使い分ける
+## 別 Issue で依頼するもの（この Issue では扱わない）
 
-### 2. 環境シークレットの登録
-
-[Cloud Agent シークレット設定](https://cursor.com/dashboard?tab=cloud-agents)（リポジトリ `TryOneLinkUDL`）に、少なくとも次を登録してください（値はチャットや公開 Issue 本文に貼らない）。
-
-| 名前 | 用途 |
+| 内容 | Issue |
 | --- | --- |
-| `GH_TOKEN` | `issues: write` 付き PAT。`gh` で Human / 検証 Issue を作成（[GITHUB_CLI.md](./GITHUB_CLI.md)） |
-| `APPSFLYER_DEV_KEY` | AppsFlyer Dev Key（Human: AppsFlyer 設定 Issue 完了後） |
-| `APPLE_APP_ID` | iOS App Store ID（数字のみ） |
+| `GH_TOKEN` の登録 | [#15](https://github.com/tfandkusu/TryOneLinkUDL/issues/15) |
+| AppsFlyer Dev Key / Apple App ID | [#12](https://github.com/tfandkusu/TryOneLinkUDL/issues/12) |
+| 検証 OS の選択 | [#11](https://github.com/tfandkusu/TryOneLinkUDL/issues/11) |
 
-シークレットを追加・変更したら **新しい Cloud Agent 実行**を起動してください（既存 VM には渡りません）。
-
-### 3. エージェント側での確認
-
-エージェントは起動後に `./scripts/verify-agent-env.sh` および `./scripts/apply-cloud-secrets.sh` を実行します。
-
-### 4. 完了の連絡
-
-上記が済んだらこの Issue にチェックリスト付きでコメントしてください。未完了の項目があればその旨も書いてください。
+認証情報はリポジトリにコミットしないでください（[CLOUD_AGENT_SECRETS.md](./CLOUD_AGENT_SECRETS.md)）。
