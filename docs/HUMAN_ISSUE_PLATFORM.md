@@ -18,7 +18,8 @@
 | 選択肢 | 用途 |
 |--------|------|
 | **macOS** | iOS シナリオ 1–3 の録画、Android は `assembleDebug` / ユニットテストのみ |
-| **Ubuntu** | Android シナリオ 1–3 のエミュレータ録画 |
+| **Ubuntu（KVM / nested 仮想化）** | Android シナリオ 1–3 のエミュレータ録画（KVM なしの Ubuntu VM ではエミュレータ不可） |
+| **実機 Android + adb** | macOS 環境のまま USB 接続実機で録画（エミュレータ不要） |
 | **両方** | iOS は macOS、Android は Ubuntu で別 Issue / 別実行に分割 |
 
 Issue コメントで上記のいずれか（と、Android を実機で撮る場合はその旨）を返信してください。
