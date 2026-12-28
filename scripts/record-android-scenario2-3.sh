@@ -8,7 +8,11 @@ ACTIVITY="${PKG}/.MainActivity"
 CODE="${CAMPAIGN_CODE:-XYZ789}"
 
 mkdir -p "$ART"
-[[ -e /dev/kvm ]] || { echo "/dev/kvm missing — run on Ubuntu nested VM" >&2; exit 1; }
+# 実機 adb のみなら REQUIRE_KVM=0（macOS でも可）。エミュレータは REQUIRE_KVM=1 かつ /dev/kvm
+if [[ "${REQUIRE_KVM:-1}" == "1" ]] && [[ ! -e /dev/kvm ]]; then
+  echo "/dev/kvm missing — use nested Ubuntu, or REQUIRE_KVM=0 with a device on adb" >&2
+  exit 1
+fi
 
 cd "$ROOT/android"
 ./gradlew assembleDebug
