@@ -1,0 +1,21 @@
+# Secrets — never commit real keys
+ios/Config/Secrets.xcconfig
+android/local.properties
+**/*.keystore
+**/*.jks
+
+# Xcode
+ios/**/xcuserdata/
+ios/**/DerivedData/
+ios/**/.swiftpm/
+*.xcuserstate
+
+# Android
+android/.gradle/
+android/**/build/
+android/**/.cxx/
+android/.idea/
+*.iml
+
+# macOS
+.DS_Store

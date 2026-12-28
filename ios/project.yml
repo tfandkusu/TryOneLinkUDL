@@ -1,0 +1,38 @@
+name: TryOneLinkUDL
+options:
+  bundleIdPrefix: com.tfandkusu
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+packages:
+  AppsFlyerLib:
+    url: https://github.com/AppsFlyerSDK/AppsFlyerFramework
+    from: "6.15.0"
+configs:
+  Debug: debug
+  Release: release
+configFiles:
+  Debug: Config/AppsFlyer.xcconfig
+  Release: Config/AppsFlyer.xcconfig
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    INFOPLIST_KEY_CFBundleDisplayName: TryOneLink UDL
+targets:
+  TryOneLinkUDL:
+    type: application
+    platform: iOS
+    sources:
+      - path: TryOneLinkUDL
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.tfandkusu.toludl
+        INFOPLIST_FILE: TryOneLinkUDL/Info.plist
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: ""
+    dependencies:
+      - package: AppsFlyerLib
+        product: AppsFlyerLib
+    scheme:
+      testTargets: []

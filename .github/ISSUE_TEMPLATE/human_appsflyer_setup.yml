@@ -1,0 +1,36 @@
+name: Human — AppsFlyer / OneLink 初期設定
+description: 人間による AppsFlyer ダッシュボード・OneLink・署名のセットアップ依頼
+title: "Human: AppsFlyer / OneLink の初期設定"
+labels:
+  - Human
+body:
+  - type: markdown
+    attributes:
+      value: |
+        認証情報は **この Issue の非公開コメント** または Cloud Agent シークレットで共有し、リポジトリにはコミットしないでください。
+  - type: checkboxes
+    id: appsflyer
+    attributes:
+      label: AppsFlyer ダッシュボード
+      options:
+        - label: iOS / Android アプリ登録（Bundle ID `com.tfandkusu.toludl`）
+        - label: Dev Key をエージェントに共有
+        - label: iOS Apple App ID（数字）を共有
+        - label: OneLink テンプレート作成（サブドメイン決定）
+  - type: textarea
+    id: onelink_host
+    attributes:
+      label: OneLink ホスト
+      description: 例 `abcd1234.onelink.me`
+    validations:
+      required: true
+  - type: textarea
+    id: test_link
+    attributes:
+      label: テスト用 OneLink URL（deep_link_value に toludl URI）
+      description: 例 `...&deep_link_value=toludl%3A%2F%2Fopen%3Fcampaign_code%3DABC123`
+  - type: textarea
+    id: signing
+    attributes:
+      label: 署名・検証情報
+      description: iOS Team ID、Android SHA-256 など

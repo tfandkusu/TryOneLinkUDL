@@ -1,0 +1,26 @@
+name: UDL 動作確認（Android）
+description: Android で 3 シナリオの検証動画を掲載
+title: "UDL 動作確認レポート（Android）"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        goal.md に従い、**3 シナリオすべて**の証跡を載せてください（動画はシナリオごとに分割可）。
+  - type: textarea
+    id: video1
+    attributes:
+      label: シナリオ1（Deferred）動画
+    validations:
+      required: true
+  - type: textarea
+    id: video2
+    attributes:
+      label: シナリオ2（Direct）動画
+    validations:
+      required: true
+  - type: textarea
+    id: video3
+    attributes:
+      label: シナリオ3（ランチャー）動画
+    validations:
+      required: true
