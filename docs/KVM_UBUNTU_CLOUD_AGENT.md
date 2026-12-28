@@ -16,8 +16,8 @@ macOS 1 環境に Ubuntu を混在できないため、Android 用は **別名�
 5. 必須項目:
    - `"platform": "ubuntu"`
    - `"virtualization": "nested"`
-   - `install` → `bash scripts/cloud-env-install-android.sh`
-   - `start` → `bash scripts/cloud-env-start-android-emulator.sh`
+   - `install` → `cd /agent/repos/TryOneLinkUDL && bash scripts/cloud-env-install-android.sh`
+   - `start` → `cd /agent/repos/TryOneLinkUDL && bash scripts/cloud-env-start-android-emulator.sh`
 
 リポジトリ同梱の雛形: [`.cursor/environment-android-kvm.json`](../.cursor/environment-android-kvm.json)
 
