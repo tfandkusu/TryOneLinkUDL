@@ -1,0 +1,23 @@
+name: Human — Android 実機検証の準備
+description: エミュレータが使えないとき、実機 adb で UDL 動画を撮るための依頼
+title: "Human: Android 実機で UDL 検証動画を撮る準備"
+labels:
+  - Human
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Cloud Agent（macOS / 通常 Ubuntu）では Android エミュレータが使えません。[docs/ANDROID_DEVICE.md](../blob/main/docs/ANDROID_DEVICE.md) 参照。
+  - type: checkboxes
+    id: setup
+    attributes:
+      label: お願いしたいこと
+      options:
+        - label: USB またはワイヤレス adb で実機を接続可能にする（開発者向けオプション ON）
+        - label: 実機で `./scripts/record-android-scenario2-3.sh` を実行する方針でよい
+        - label: 代わりに手元で 3 シナリオ動画を撮り、検証 Issue に貼る
+  - type: textarea
+    id: device
+    attributes:
+      label: 端末情報（任意）
+      placeholder: 例 Pixel 8 / Android 15

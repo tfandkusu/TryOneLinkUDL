@@ -46,7 +46,24 @@ gh issue create -R tfandkusu/TryOneLinkUDL \
 
 Web: https://github.com/tfandkusu/TryOneLinkUDL/issues/new?template=human_cloud_platform.yml （本文は [HUMAN_ISSUE_PLATFORM.md](./HUMAN_ISSUE_PLATFORM.md)）
 
+## Human Issue（Android 実機）
+
+```bash
+./scripts/gh-create-human-android-device.sh
+```
+
+Web: https://github.com/tfandkusu/TryOneLinkUDL/issues/new?template=human_android_device.yml
+
 ## UDL 検証 Issue（動画投稿先）
+
+`GH_TOKEN` がある場合（動画が `/opt/cursor/artifacts/` にある想定）:
+
+```bash
+./scripts/gh-create-verification-ios-issue.sh
+./scripts/gh-create-verification-android-issue.sh
+```
+
+環境変数 `VIDEO_SCENARIO1` などでパスを上書き可能。シナリオ 1 未実施のときは iOS スクリプトは 2・3 のみ添付。
 
 マージ後のテンプレート URL（Web UI）:
 

@@ -38,6 +38,16 @@
 
 OneLink 経由は `./scripts/apply-cloud-secrets.sh` 後に再録画する。
 
+## Android 暫定録画（Ubuntu + KVM）
+
+macOS クラウド VM ではエミュレータが起動しない。**KVM 付き Ubuntu** または **実機 adb** で実行（詳細 [ANDROID_DEVICE.md](./ANDROID_DEVICE.md)）。
+
+```bash
+# エミュレータ起動・ADB 接続済みが前提
+./scripts/record-android-scenario2-3.sh
+./scripts/verify-android-scenario3-launcher.sh  # 画面確認のみ
+```
+
 ## 動画 Issue
 
 - **iOS 用 Issue** と **Android 用 Issue** を別に作成（テンプレート参照）

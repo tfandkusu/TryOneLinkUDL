@@ -16,11 +16,13 @@ AppsFlyer **Unified Deep Linking (UDL)** の動作確認用サンプル（iOS / 
 | `android/` | Jetpack Compose + AppsFlyer Android SDK |
 | `docs/ONELINK.md` | リンク設計 |
 | `docs/VERIFICATION.md` | 検証・動画 Issue 手順 |
+| `docs/ANDROID_DEVICE.md` | Android 実機 / KVM の選び方 |
 
 ## 次のステップ
 
-1. Cloud Agent に `GH_TOKEN`（issues 書き込み）と [AppsFlyer シークレット](./docs/CLOUD_AGENT_SECRETS.md) を登録
-2. `./scripts/gh-create-human-issue.sh` で **Human** Issue を作成（[docs/GITHUB_CLI.md](./docs/GITHUB_CLI.md)）
-3. Human Issue 完了後、エージェントが UDL 検証と動画 Issue 投稿まで継続
+1. Cloud Agent に `GH_TOKEN`（issues 書き込み）と [AppsFlyer シークレット](./docs/CLOUD_AGENT_SECRETS.md) を登録し **新セッション**を起動
+2. `./scripts/verify-agent-env.sh` が通ることを確認
+3. `./scripts/gh-create-human-issue.sh`（AppsFlyer）と、Android 実機なら `./scripts/gh-create-human-android-device.sh`（[GITHUB_CLI.md](./docs/GITHUB_CLI.md)）
+4. 検証完了後 `./scripts/gh-create-verification-ios-issue.sh` と Android 用スクリプトで動画 Issue を作成
 
 [docs/SETUP.md](./docs/SETUP.md) 参照。
